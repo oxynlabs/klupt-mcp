@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.klupt/instagram",
+  "title": "Klupt Instagram API",
+  "description": "Instagram followers and following in real newest-first order, plus profiles, posts and reels.",
+  "version": "1.0.0",
+  "websiteUrl": "https://api.klupt.io/docs/mcp",
+  "icons": [{ "src": "https://api.klupt.io/static/img/icon.png", "mimeType": "image/png" }],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.klupt.io/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "Your Klupt API key (kd_live_… or kd_test_… for sample data). Get one at https://api.klupt.io/signup",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
