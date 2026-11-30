@@ -167,6 +167,7 @@ Most Instagram data APIs return follower and following lists in an order that is
 ## Built on the Klupt API
 
 - [Klupt](https://klupt.io): see who an Instagram account followed most recently (web, Android, Chrome extension).
+- [RecentlyFollowed](https://recentlyfollowed.io): an hourly recent-follows tracker, also built by the Klupt team.
 
 Building on it? Email api@klupt.io to be listed.
 
@@ -175,6 +176,8 @@ Building on it? Email api@klupt.io to be listed.
 - REST API + docs: <https://api.klupt.io/docs>
 - OpenAPI: <https://api.klupt.io/openapi.json>
 - Server card: <https://api.klupt.io/mcp/server-card>
+- Official MCP Registry: `io.klupt/instagram`
+- Customers: <https://api.klupt.io/customers>
 - Support: api@klupt.io
 
 ## License
