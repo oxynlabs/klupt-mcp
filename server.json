@@ -3,8 +3,9 @@
   "name": "io.klupt/instagram",
   "title": "Klupt Instagram API",
   "description": "Instagram followers and following in real newest-first order, plus profiles, posts and reels.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://api.klupt.io/docs/mcp",
+  "repository": { "url": "https://github.com/oxynlabs/klupt-mcp", "source": "github" },
   "icons": [{ "src": "https://api.klupt.io/static/img/icon.png", "mimeType": "image/png" }],
   "remotes": [
     {

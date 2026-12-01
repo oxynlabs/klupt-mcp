@@ -182,6 +182,8 @@ Building on it? Email api@klupt.io to be listed.
 - Glama: <https://glama.ai/mcp/connectors/io.klupt/instagram>
 - mcpservers.org: <https://mcpservers.org/servers/oxynlabs/klupt-mcp>
 - Customers: <https://api.klupt.io/customers>
+- JavaScript / TypeScript SDK: <https://github.com/oxynlabs/klupt-js>
+- Python SDK: <https://github.com/oxynlabs/klupt-python>
 - Support: api@klupt.io
 
 ## License
