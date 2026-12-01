@@ -1,5 +1,7 @@
 # Klupt MCP server: Instagram followers and following, newest first
 
+[![Glama](https://glama.ai/mcp/connectors/io.klupt/instagram/badges/score.svg)](https://glama.ai/mcp/connectors/io.klupt/instagram)
+
 **Klupt is a hosted MCP server for Instagram data.** It gives Claude, Cursor, VS Code Copilot, Codex, Windsurf, Gemini CLI and any MCP client 32 read-only tools for public Instagram accounts. Its unique feature is real **newest-first follower and following lists**: position 1 is the account someone followed most recently.
 
 - **URL:** `https://api.klupt.io/mcp` (streamable HTTP, stateless, nothing to install)
@@ -177,6 +179,7 @@ Building on it? Email api@klupt.io to be listed.
 - OpenAPI: <https://api.klupt.io/openapi.json>
 - Server card: <https://api.klupt.io/mcp/server-card>
 - Official MCP Registry: `io.klupt/instagram`
+- Glama: <https://glama.ai/mcp/connectors/io.klupt/instagram>
 - Customers: <https://api.klupt.io/customers>
 - Support: api@klupt.io
 
